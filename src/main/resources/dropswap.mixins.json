@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.dropswap.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BlockDropMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
